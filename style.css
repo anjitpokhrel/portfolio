@@ -350,7 +350,7 @@ section {
 
 }
 .Skils-container{
-    display: grid;
+    display:grid;
     grid-template-columns: repest(auto-fit,minmax(100px,1fr));
     align-items: center;
     gap:2.5rem;
@@ -360,12 +360,16 @@ section {
     justify-content: center;
     align-items: center;
     background-color: var(--main-color);
-    height: 500px;
+    height: 200px;
     border-radius: 3rem;
     cursor: pointer
     border:5px solid transparent;
     transition : 0.4 ease-in-out;
  }
 .Skils-box-hover{
-    
+background-color:var(--second-bg-color);
+color: var(--main-color);
+border: 5px solid var(--main-color);
+transform: scale(1.03);
+
 }
