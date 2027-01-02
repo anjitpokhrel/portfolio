@@ -342,7 +342,7 @@ section {
     margin: 5rem 0;
 }
 .Skils {
-    background-color: var(--text-color);
+    background-color: var(--bg-color);
     color:black;
 }
 .Skils h2{
@@ -355,4 +355,4 @@ section {
     align-items: center;
     gap:2.5rem;
 }
-
+ .services-box
