@@ -326,7 +326,7 @@ section {
   margin: 3rem 0;
 }
 ::-webkit-scrollbar {
-  width: 20px;
+  width: 10px;
 }
 ::-webkit-scrollbar-thumb {
   background-color: var(--main-color);
