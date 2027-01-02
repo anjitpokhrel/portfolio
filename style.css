@@ -319,3 +319,10 @@ section {
   font-size: 7rem;
   text-size: left;
 }
+.about-content p {
+    font size : 1.8 rem;
+
+}
+.about-content .btn{
+    margin: 3rem 0;
+}
