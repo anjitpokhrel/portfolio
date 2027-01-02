@@ -360,7 +360,7 @@ section {
     justify-content: center;
     align-items: center;
     background-color: var(--main-color);
-    height: 200px;
+    height: 300px;
     border-radius: 3rem;
     cursor: pointer
     border:5px solid transparent;
@@ -371,5 +371,14 @@ background-color:var(--second-bg-color);
 color: var(--main-color);
 border: 5px solid var(--main-color);
 transform: scale(1.03);
+
+}
+.skils-info{
+    display:fxex ;
+    flex-direction: column ;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
 
 }
