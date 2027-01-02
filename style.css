@@ -320,9 +320,19 @@ section {
   text-size: left;
 }
 .about-content p {
-    font size : 1.8 rem;
+    font-size : 1.8 rem;
 
 }
 .about-content .btn{
     margin: 3rem 0;
+}
+::-webkit-scrollbar{
+    width: 20px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: var(--main-color);
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: var(--main-color);
 }
