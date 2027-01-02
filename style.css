@@ -341,39 +341,46 @@ section {
     font-size: 7rem;
     margin: 5rem 0;
 }
+
+
 .Skils {
     background-color: var(--bg-color);
-    color:black;
+    color: black;
 }
-.Skils h2{
-    color:var(--text-color);
 
+.Skils h2 {
+    color: var(--text-color);
 }
-.Skils-container{
-    display:grid;
-    grid-template-columns: repest(auto-fit,minmax(100px,1fr));
+
+.Skils-container {
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     align-items: center;
-    gap:2.5rem;
+    gap: 2.5rem;
 }
- .Skils-box{
+
+.Skils-box {
     display: flex;
     justify-content: center;
     align-items: center;
     background-color: var(--main-color);
-    height: 300px;
+     width: 300px;
+    height: 250px;
+   
     border-radius: 3rem;
-    cursor: pointer
-    border:5px solid transparent;
-    transition : 0.4 ease-in-out;
- }
-.Skils-box-hover{
-background-color:var(--second-bg-color);
-color: var(--main-color);
-border: 5px solid var(--main-color);
-transform: scale(1.03);
-
+    cursor: pointer;
+    border: 5px solid transparent;
+    transition: 0.4s ease-in-out;
 }
-.skils-info{
+
+.Skils-box:hover {
+    background-color: var(--second-bg-color);
+    color: var(--main-color);
+    border: 5px solid var(--main-color);
+    transform: scale(1.03);
+}
+
+.Skils-info{
     display:fxex ;
     flex-direction: column ;
     text-align: center;
